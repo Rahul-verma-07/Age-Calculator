@@ -3,7 +3,7 @@
 **Author:**  Rahul Verma
 
 Digital simulation of age difference.  
-A functional age calculating program developed using **C language**.
+A fully functional age calculating program developed using **C language**.
 
 ## Concepts Used
 
